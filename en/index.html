@@ -39,6 +39,30 @@
 #gallery .cine-slide[data-current]{opacity:1;visibility:visible;transform:none;transition-delay:0s}
 #gallery .cine-fallback img{max-height:24rem;object-fit:contain}
 @media(prefers-reduced-motion:reduce){#gallery .cine-slide{transition:none}}
+
+/* Slow first-screen background movement; no animation applied to content. */
+.hero-band[aria-labelledby="hero-title"] {
+  background-color: #2b2922;
+  background-image: linear-gradient(125deg, #2b2922 0%, #3a372c 27%, #24261f 54%, #353026 77%, #2b2922 100%);
+  background-size: 400% 400%;
+  background-position: 18% 44%;
+  animation: hero-breathing-gradient 17s ease infinite;
+}
+@keyframes hero-breathing-gradient {
+  0%, 100% { background-position: 18% 44%; }
+  50% { background-position: 82% 58%; }
+}
+:root[data-page-hidden] .hero-band[aria-labelledby="hero-title"],
+:root[data-viewport-motion] .hero-band[aria-labelledby="hero-title"]:not([data-ambient-visible]) {
+  animation-play-state: paused;
+}
+:root[data-motion="off"] .hero-band[aria-labelledby="hero-title"] {
+  animation: none;
+  background-position: 50% 50%;
+}
+@media (prefers-reduced-motion: reduce), (update: slow) {
+  .hero-band[aria-labelledby="hero-title"] { animation: none; background-position: 50% 50%; }
+}
 </style></head><body id="top"><a class="skip" href="#main">Skip to main content</a><div class="masthead"><header><div class="wrap header"><a class="brand" href="/family-psychology-demo/en/"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M22 34C4 36 6 12 20 13c7 1 7 10 1 12-5 2-8-4-4-7m7-5c18-2 16 22 2 21-7-1-7-10-1-12 5-2 8 4 4 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span><strong>A Place to Talk</strong><small>Family psychologist</small></span></a><nav aria-label="Menu"><a href="#formats">Consultations</a><a href="#about">About</a><a href="#self-check">Self-checks</a><a href="#faq">Questions</a><a href="#pricing">Pricing</a><a class="booking-nav-link" href="#booking">Contact</a></nav><a class="lang" lang="ru" hreflang="ru" href="/family-psychology-demo/">Русский</a><details class="mobile"><summary>Menu</summary><nav aria-label="Menu"><a href="#formats">Consultations</a><a href="#about">About</a><a href="#self-check">Self-checks</a><a href="#faq">Questions</a><a href="#pricing">Pricing</a><a class="booking-nav-link" href="#booking">Contact</a></nav></details></div></header></div><main id="main" tabindex="-1"><section class="hero-band" aria-labelledby="hero-title"><div class="hero-contours" aria-hidden="true"><svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" focusable="false"><defs><linearGradient id="hero-contour-ink" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#c8a77d" stop-opacity=".05"/><stop offset=".48" stop-color="#dbc296" stop-opacity=".31"/><stop offset="1" stop-color="#b0bc86" stop-opacity="0"/></linearGradient></defs><g fill="none" stroke="url(#hero-contour-ink)" stroke-width="1.1"><path d="M-60 390C145 260 252 455 433 295S695 137 863 191"/><path d="M-62 422C145 286 267 483 451 320S703 153 863 213"/><path d="M-64 455C149 307 287 510 479 341S728 177 863 240"/></g></svg></div><div class="wrap hero"><div class="hero-copy"><span class="hero-demo">Portfolio demonstration · illustrations and sample terms. Contact details are for questions about the project.</span><p class="eyebrow">Private practice · family psychology</p><h1 id="hero-title">A place<br>to talk</h1><p class="lead">If important conversations at home end in arguments or silence, start with one situation. You don’t have to come as a couple. Sessions are designed for couples, adults, children aged 7–15 and parents.</p><div class="hero-actions"><div class="hero-buttons"><a class="button primary book-button" data-booking-open href="#booking">Book a consultation</a><a class="button secondary" href="#first">What to expect at your first session</a></div><a class="hero-check" href="#self-check">Try a reflection exercise</a></div></div><figure class="hero-portrait"><img alt="Portrait of Ekaterina Skvortsova" src="/family-psychology-demo/images/consulting-portrait.webp" srcset="/family-psychology-demo/images/consulting-portrait-mobile.webp 360w, /family-psychology-demo/images/consulting-portrait-small.webp 480w, /family-psychology-demo/images/consulting-portrait-medium.webp 736w, /family-psychology-demo/images/consulting-portrait.webp 1122w" sizes="(max-width: 465px) calc(100vw - 34px), (max-width: 650px) 430px, (max-width: 1010px) 44vw, min(46vw, 520px, 65svh)" width="1122" height="1402" fetchpriority="high" decoding="async"><figcaption><strong>A Place to Talk</strong><span>Family psychologist<span class="portrait-city">Moscow</span></span></figcaption></figure></div><ul class="wrap hero-practice" aria-label="Areas of practice"><li>Spouses and couples</li><li>Individual consultations</li><li>Children and parents</li></ul></section><section id="formats" class="section wrap format-section" aria-labelledby="formats-title"><p class="eyebrow">Consultation formats</p><div class="section-head"><h2 id="formats-title">What brings you here?</h2><p>Explore four ways to begin. Each card gives examples of what you can bring to a session.</p></div><div class="services format-cards"><article class="service format-card format-card--couples" aria-labelledby="format-title-couples">
  <div class="format-card-head"><div class="format-icon"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="17" cy="23" r="10"/><circle cx="31" cy="23" r="10"/></svg></div><div><h3 id="format-title-couples">For spouses and couples</h3></div></div>
  <figure class="format-visual"><div><img loading="lazy" decoding="async" src="/family-psychology-demo/images/office-two-chairs-640.webp" srcset="/family-psychology-demo/images/office-two-chairs-640.webp 640w, /family-psychology-demo/images/office-two-chairs-1440.webp 1440w" sizes="(max-width:650px) calc(100vw - 66px), (max-width:1050px) 41vw, 544px" width="1440" height="810" alt="A psychologist in conversation with a couple"></div></figure>
