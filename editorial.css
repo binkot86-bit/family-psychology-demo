@@ -222,9 +222,13 @@ body #formats .format-card{padding-block:18px}
 @media(prefers-reduced-motion:no-preference){
 html:not([data-motion=off]) .masthead .header>nav>a{transition:background-size .24s ease}
 html:not([data-motion=off]) .extra[open] div,html:not([data-motion=off]) .mobile[open] nav{animation:paper-in .22s ease-out}
-html:not([data-motion=off]) #formats .format-visual img{transition:scale .65s ease}
-html:not([data-motion=off]) #formats .format-card:hover img{scale:1.025}
 html:not([data-motion=off]) .hero-band .lead{animation:paper-in .42s ease-out}
 }
 @keyframes paper-in{from{opacity:.35;translate:0 6px}to{opacity:1;translate:0 0}}
 @media(prefers-reduced-motion:reduce){html body *,html body *::after,html body *::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.gallery-controls{display:none}
+[data-auto-ready] .gallery-controls{display:flex;position:absolute;bottom:14px;right:14px;z-index:8;background:#222a20ec;color:white;border-radius:32px;overflow:hidden;pointer-events:auto}
+.gallery-controls button{border:0;background:none;color:white;font:700 14px var(--sans);min-width:44px;height:44px;padding:0 10px}
+.gallery-controls button:not(:nth-child(2)){font:22px system-ui}
+.gallery-controls button:hover{background:#ffffff26}
+.gallery-controls button:focus-visible{outline:2px solid white;outline-offset:-5px}
